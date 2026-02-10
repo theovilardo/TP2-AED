@@ -7,6 +7,7 @@ public class ParCarreraMateria {
     public ParCarreraMateria(String carrera, String nombreMateria) {
         this.carrera = carrera;
         this.nombreMateria = nombreMateria;
+        teste teste teste
     }
 
     public String getNombreMateria() {
